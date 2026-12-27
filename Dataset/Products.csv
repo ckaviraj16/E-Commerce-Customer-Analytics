@@ -1,0 +1,151 @@
+product_id,product_name,category,list_price
+P0001,Wireless Earbuds - Essential,Electronics,1299.00
+P0002,Wireless Earbuds - Classic,Electronics,2349.00
+P0003,Wireless Earbuds - Premium,Electronics,3599.00
+P0004,Power Bank - Essential,Electronics,1299.00
+P0005,Power Bank - Classic,Electronics,2149.00
+P0006,Power Bank - Premium,Electronics,3149.00
+P0007,Bluetooth Speaker - Essential,Electronics,1749.00
+P0008,Bluetooth Speaker - Classic,Electronics,3399.00
+P0009,Bluetooth Speaker - Premium,Electronics,5349.00
+P0010,USB-C Charger - Essential,Electronics,649.00
+P0011,USB-C Charger - Classic,Electronics,1149.00
+P0012,USB-C Charger - Premium,Electronics,1799.00
+P0013,Smartwatch - Essential,Electronics,2749.00
+P0014,Smartwatch - Classic,Electronics,5599.00
+P0015,Smartwatch - Premium,Electronics,8899.00
+P0016,Cotton T-Shirt - Essential,Fashion,549.00
+P0017,Cotton T-Shirt - Classic,Fashion,849.00
+P0018,Cotton T-Shirt - Premium,Fashion,1199.00
+P0019,Denim Jeans - Essential,Fashion,1199.00
+P0020,Denim Jeans - Classic,Fashion,1799.00
+P0021,Denim Jeans - Premium,Fashion,2549.00
+P0022,Casual Shirt - Essential,Fashion,899.00
+P0023,Casual Shirt - Classic,Fashion,1299.00
+P0024,Casual Shirt - Premium,Fashion,1849.00
+P0025,Kurta - Essential,Fashion,899.00
+P0026,Kurta - Classic,Fashion,1499.00
+P0027,Kurta - Premium,Fashion,2249.00
+P0028,Running Shoes - Essential,Fashion,1449.00
+P0029,Running Shoes - Classic,Fashion,2449.00
+P0030,Running Shoes - Premium,Fashion,3599.00
+P0031,Cookware Set - Essential,Home & Kitchen,1849.00
+P0032,Cookware Set - Classic,Home & Kitchen,3099.00
+P0033,Cookware Set - Premium,Home & Kitchen,4499.00
+P0034,Water Bottle - Essential,Home & Kitchen,449.00
+P0035,Water Bottle - Classic,Home & Kitchen,799.00
+P0036,Water Bottle - Premium,Home & Kitchen,1149.00
+P0037,Bed Sheet Set - Essential,Home & Kitchen,949.00
+P0038,Bed Sheet Set - Classic,Home & Kitchen,1449.00
+P0039,Bed Sheet Set - Premium,Home & Kitchen,2099.00
+P0040,Storage Organizer - Essential,Home & Kitchen,599.00
+P0041,Storage Organizer - Classic,Home & Kitchen,1049.00
+P0042,Storage Organizer - Premium,Home & Kitchen,1599.00
+P0043,Electric Kettle - Essential,Home & Kitchen,1149.00
+P0044,Electric Kettle - Classic,Home & Kitchen,1649.00
+P0045,Electric Kettle - Premium,Home & Kitchen,2299.00
+P0046,Face Wash - Essential,Beauty & Personal Care,249.00
+P0047,Face Wash - Classic,Beauty & Personal Care,399.00
+P0048,Face Wash - Premium,Beauty & Personal Care,549.00
+P0049,Sunscreen - Essential,Beauty & Personal Care,349.00
+P0050,Sunscreen - Classic,Beauty & Personal Care,549.00
+P0051,Sunscreen - Premium,Beauty & Personal Care,749.00
+P0052,Moisturizer - Essential,Beauty & Personal Care,349.00
+P0053,Moisturizer - Classic,Beauty & Personal Care,599.00
+P0054,Moisturizer - Premium,Beauty & Personal Care,899.00
+P0055,Shampoo - Essential,Beauty & Personal Care,299.00
+P0056,Shampoo - Classic,Beauty & Personal Care,449.00
+P0057,Shampoo - Premium,Beauty & Personal Care,699.00
+P0058,Hair Dryer - Essential,Beauty & Personal Care,1199.00
+P0059,Hair Dryer - Classic,Beauty & Personal Care,1799.00
+P0060,Hair Dryer - Premium,Beauty & Personal Care,2549.00
+P0061,Yoga Mat - Essential,Sports & Fitness,599.00
+P0062,Yoga Mat - Classic,Sports & Fitness,999.00
+P0063,Yoga Mat - Premium,Sports & Fitness,1449.00
+P0064,Resistance Band Set - Essential,Sports & Fitness,399.00
+P0065,Resistance Band Set - Classic,Sports & Fitness,649.00
+P0066,Resistance Band Set - Premium,Sports & Fitness,899.00
+P0067,Dumbbell Pair - Essential,Sports & Fitness,899.00
+P0068,Dumbbell Pair - Classic,Sports & Fitness,1299.00
+P0069,Dumbbell Pair - Premium,Sports & Fitness,1849.00
+P0070,Gym Bag - Essential,Sports & Fitness,699.00
+P0071,Gym Bag - Classic,Sports & Fitness,1149.00
+P0072,Gym Bag - Premium,Sports & Fitness,1699.00
+P0073,Cricket Bat - Essential,Sports & Fitness,1299.00
+P0074,Cricket Bat - Classic,Sports & Fitness,2149.00
+P0075,Cricket Bat - Premium,Sports & Fitness,3149.00
+P0076,Notebook Set - Essential,Books & Stationery,199.00
+P0077,Notebook Set - Classic,Books & Stationery,299.00
+P0078,Notebook Set - Premium,Books & Stationery,449.00
+P0079,Planner - Essential,Books & Stationery,349.00
+P0080,Planner - Classic,Books & Stationery,499.00
+P0081,Planner - Premium,Books & Stationery,749.00
+P0082,Pen Set - Essential,Books & Stationery,149.00
+P0083,Pen Set - Classic,Books & Stationery,299.00
+P0084,Pen Set - Premium,Books & Stationery,449.00
+P0085,Study Guide - Essential,Books & Stationery,399.00
+P0086,Study Guide - Classic,Books & Stationery,599.00
+P0087,Study Guide - Premium,Books & Stationery,799.00
+P0088,Fiction Paperback - Essential,Books & Stationery,249.00
+P0089,Fiction Paperback - Classic,Books & Stationery,449.00
+P0090,Fiction Paperback - Premium,Books & Stationery,649.00
+P0091,Coffee Blend - Essential,Grocery & Essentials,299.00
+P0092,Coffee Blend - Classic,Grocery & Essentials,449.00
+P0093,Coffee Blend - Premium,Grocery & Essentials,649.00
+P0094,Dry Fruit Mix - Essential,Grocery & Essentials,499.00
+P0095,Dry Fruit Mix - Classic,Grocery & Essentials,699.00
+P0096,Dry Fruit Mix - Premium,Grocery & Essentials,899.00
+P0097,Herbal Tea - Essential,Grocery & Essentials,249.00
+P0098,Herbal Tea - Classic,Grocery & Essentials,349.00
+P0099,Herbal Tea - Premium,Grocery & Essentials,449.00
+P0100,Breakfast Oats - Essential,Grocery & Essentials,199.00
+P0101,Breakfast Oats - Classic,Grocery & Essentials,249.00
+P0102,Breakfast Oats - Premium,Grocery & Essentials,349.00
+P0103,Organic Honey - Essential,Grocery & Essentials,299.00
+P0104,Organic Honey - Classic,Grocery & Essentials,399.00
+P0105,Organic Honey - Premium,Grocery & Essentials,549.00
+P0106,Board Game - Essential,Toys & Games,599.00
+P0107,Board Game - Classic,Toys & Games,1049.00
+P0108,Board Game - Premium,Toys & Games,1599.00
+P0109,Building Blocks - Essential,Toys & Games,599.00
+P0110,Building Blocks - Classic,Toys & Games,1149.00
+P0111,Building Blocks - Premium,Toys & Games,1799.00
+P0112,Puzzle Set - Essential,Toys & Games,349.00
+P0113,Puzzle Set - Classic,Toys & Games,599.00
+P0114,Puzzle Set - Premium,Toys & Games,899.00
+P0115,Remote Control Car - Essential,Toys & Games,1149.00
+P0116,Remote Control Car - Classic,Toys & Games,1849.00
+P0117,Remote Control Car - Premium,Toys & Games,2699.00
+P0118,Art Kit - Essential,Toys & Games,499.00
+P0119,Art Kit - Classic,Toys & Games,899.00
+P0120,Art Kit - Premium,Toys & Games,1349.00
+P0121,Laptop Stand - Essential,Office & Accessories,699.00
+P0122,Laptop Stand - Classic,Office & Accessories,1149.00
+P0123,Laptop Stand - Premium,Office & Accessories,1699.00
+P0124,Wireless Mouse - Essential,Office & Accessories,549.00
+P0125,Wireless Mouse - Classic,Office & Accessories,949.00
+P0126,Wireless Mouse - Premium,Office & Accessories,1349.00
+P0127,Desk Lamp - Essential,Office & Accessories,949.00
+P0128,Desk Lamp - Classic,Office & Accessories,1449.00
+P0129,Desk Lamp - Premium,Office & Accessories,2099.00
+P0130,Laptop Bag - Essential,Office & Accessories,1149.00
+P0131,Laptop Bag - Classic,Office & Accessories,1649.00
+P0132,Laptop Bag - Premium,Office & Accessories,2299.00
+P0133,Keyboard - Essential,Office & Accessories,1049.00
+P0134,Keyboard - Classic,Office & Accessories,1799.00
+P0135,Keyboard - Premium,Office & Accessories,2699.00
+P0136,Travel Backpack - Essential,Travel & Luggage,1349.00
+P0137,Travel Backpack - Classic,Travel & Luggage,2199.00
+P0138,Travel Backpack - Premium,Travel & Luggage,3149.00
+P0139,Cabin Trolley - Essential,Travel & Luggage,2749.00
+P0140,Cabin Trolley - Classic,Travel & Luggage,4399.00
+P0141,Cabin Trolley - Premium,Travel & Luggage,6349.00
+P0142,Packing Cubes - Essential,Travel & Luggage,549.00
+P0143,Packing Cubes - Classic,Travel & Luggage,949.00
+P0144,Packing Cubes - Premium,Travel & Luggage,1349.00
+P0145,Travel Pillow - Essential,Travel & Luggage,399.00
+P0146,Travel Pillow - Classic,Travel & Luggage,649.00
+P0147,Travel Pillow - Premium,Travel & Luggage,899.00
+P0148,Duffel Bag - Essential,Travel & Luggage,949.00
+P0149,Duffel Bag - Classic,Travel & Luggage,1549.00
+P0150,Duffel Bag - Premium,Travel & Luggage,2249.00
