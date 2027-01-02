@@ -6,6 +6,12 @@ This project analyzes e-commerce customer purchasing behaviour, sales performanc
 
 The analysis helps identify valuable customers, understand purchasing patterns, evaluate revenue performance and provide business recommendations to improve customer retention.
 
+Python is directly connected to the MySQL database using SQLAlchemy and PyMySQL for integrated data analysis.
+
+## Project Workflow
+
+CSV Dataset → MySQL Database → SQL Analysis → Python Database Connection → Data Cleaning → EDA → Visualization → Business Insights
+
 ## Project Objectives
 
 - Analyze customer purchasing behaviour.
@@ -26,6 +32,8 @@ The analysis helps identify valuable customers, understand purchasing patterns, 
 - Seaborn
 - Jupyter Notebook
 - Visual Studio Code
+- SQLAlchemy
+- PyMySQL
 
 ## Dataset Overview
 
@@ -146,6 +154,16 @@ Customers with at least one delivered order were segmented using a simplified RF
 - Customers with no delivered purchase in the last 90 days, but with a previous delivered purchase, are classified as inactive.
 - December 31, 2025 is used as the reference date for customer activity analysis.
 - Customer lifetime revenue represents observed revenue within the available dataset period.
+
+
+## Database Integration
+
+Python is directly connected to the MySQL database using SQLAlchemy and PyMySQL.
+
+Data is retrieved using pd.read_sql() instead of loading CSV files directly.
+
+The MySQL password is entered at runtime using getpass() to avoid hardcoding credentials.
+
 
 ## Project Structure
 
